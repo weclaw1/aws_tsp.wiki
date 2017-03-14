@@ -6,6 +6,7 @@ git pull
 2. Create and switch to the new branch
 git checkout -b <name_of_new_branch>
 3. Make your changes and commit them with
+git add -A
 git commit -m "Description of your changes"
 4. Push your branch on github
 git push origin <name_of_new_branch>
